@@ -1,30 +1,32 @@
 /* =====================================================================
-   Theme – Công ty Cổ phần Đầu tư Phát triển Thương mại Viễn Đông
-   Màu thương hiệu: Xanh Viễn Đông #008748 · Nâu đất #934D25
+   Theme – Công ty Cổ phần Văn hóa Giáo dục Việt Mỹ (VA Schools)
+   Màu chủ đạo: #9A0036 · #009082 · #1750B5 · #725139 · #C49C57
    ===================================================================== */
 :root {
     --font: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-    --brand: #008748; --brand-2: #00A055; --brand-deep: #006B39; --earth: #934D25; --earth-soft: #F6EDE6;
-    --bg: #F7F8F7; --card: #ffffff; --card-2: #FAFBFA; --ink: #1A2420; --muted: #66706B; --line: #E6EAE7; --line-2: #D5DBD7;
-    --pri: #006B39; --pri-2: #008748; --pri-soft: #E7F4EC; --pri-ink: #ffffff;
-    --ok: #0F7A45; --ok-soft: #E4F4EA; --warn: #9A5B00; --warn-soft: #FFF4DE;
+    --brand: #9A0036; --brand-2: #C01248; --brand-deep: #6E0026; --earth: #725139; --earth-soft: #F4EEE7;
+    --accent-teal: #009082; --accent-blue: #1750B5; --accent-gold: #C49C57;
+    --bg: #F8F7F6; --card: #ffffff; --card-2: #FBFAF8; --ink: #1C1714; --muted: #6B635C; --line: #E8E3DC; --line-2: #D9D2C8;
+    --pri: #6E0026; --pri-2: #9A0036; --pri-soft: #F7E8EE; --pri-ink: #ffffff;
+    --ok: #009082; --ok-soft: #E3F5F2; --warn: #A67A2E; --warn-soft: #FBF3E4;
     --bad: #C2352A; --bad-soft: #FDECEA;
-    --th: #F3F6F4; --th-tot: #E4EFE8; --td-tot: #F5F9F6; --hover: #F6F9F7; --row-sub: #F4F7F5; --row-total: #EAF1EC; --row-tt: #FFF8E6;
-    --input-bg: #ffffff; --input-ro: #F3F5F4; --overlay: rgba(16, 24, 20, .42); --busy: rgba(255,255,255,.6);
-    --shadow-sm: 0 1px 2px rgba(16, 24, 20, .05);
-    --shadow: 0 1px 3px rgba(16, 24, 20, .06), 0 1px 2px rgba(16, 24, 20, .04);
-    --shadow-lg: 0 24px 48px -12px rgba(16, 24, 20, .22);
+    --th: #F5F1EC; --th-tot: #EDE4F0; --td-tot: #F8F2F5; --hover: #F7F3EF; --row-sub: #F5F1EC; --row-total: #F0E8ED; --row-tt: #FBF3E4;
+    --input-bg: #ffffff; --input-ro: #F4F1ED; --overlay: rgba(28, 23, 20, .42); --busy: rgba(255,255,255,.6);
+    --shadow-sm: 0 1px 2px rgba(28, 23, 20, .05);
+    --shadow: 0 1px 3px rgba(28, 23, 20, .06), 0 1px 2px rgba(28, 23, 20, .04);
+    --shadow-lg: 0 24px 48px -12px rgba(28, 23, 20, .22);
     --radius: 14px; --radius-sm: 10px; --radius-xs: 8px;
     color-scheme: light;
   }
   [data-theme="dark"] {
-    --bg: #0E1311; --card: #151B18; --card-2: #1A211E; --ink: #E7ECE9; --muted: #95A19B; --line: #252E2A; --line-2: #313B36;
-    --pri: #3CCB82; --pri-2: #1FAE66; --pri-soft: rgba(31, 174, 102, .14); --pri-ink: #06140D;
-    --earth: #D08A5C; --earth-soft: rgba(208, 138, 92, .14);
-    --ok: #4ACF8A; --ok-soft: rgba(74, 207, 138, .13); --warn: #F0B45A; --warn-soft: rgba(240, 180, 90, .13);
+    --bg: #121014; --card: #1A1619; --card-2: #211C20; --ink: #EEE8E4; --muted: #A39A93; --line: #2C262A; --line-2: #3A3338;
+    --pri: #E85A84; --pri-2: #D63A6A; --pri-soft: rgba(154, 0, 54, .22); --pri-ink: #1A0610;
+    --earth: #C49C57; --earth-soft: rgba(196, 156, 87, .14);
+    --accent-teal: #2EC4B6; --accent-blue: #5B8DE8; --accent-gold: #D4B574;
+    --ok: #2EC4B6; --ok-soft: rgba(0, 144, 130, .16); --warn: #D4B574; --warn-soft: rgba(196, 156, 87, .14);
     --bad: #FF7A6E; --bad-soft: rgba(255, 122, 110, .13);
-    --th: #1B2320; --th-tot: #1F2E27; --td-tot: #18211D; --hover: #19201D; --row-sub: #19211D; --row-total: #1E2A24; --row-tt: #2A2416;
-    --input-bg: #111714; --input-ro: #1A201D; --overlay: rgba(0, 0, 0, .6); --busy: rgba(14, 19, 17, .6);
+    --th: #221C20; --th-tot: #2A1C24; --td-tot: #1E171B; --hover: #221C20; --row-sub: #1E191C; --row-total: #261C22; --row-tt: #2A2416;
+    --input-bg: #151215; --input-ro: #1E1A1D; --overlay: rgba(0, 0, 0, .6); --busy: rgba(18, 16, 20, .6);
     --shadow-sm: 0 1px 2px rgba(0,0,0,.3); --shadow: 0 1px 3px rgba(0,0,0,.35); --shadow-lg: 0 24px 48px -12px rgba(0,0,0,.6);
     color-scheme: dark;
   }
@@ -41,8 +43,8 @@
     background: color-mix(in srgb, var(--card) 86%, transparent); backdrop-filter: saturate(180%) blur(12px); -webkit-backdrop-filter: saturate(180%) blur(12px);
     color: var(--ink); padding: 10px 20px; border-bottom: 1px solid var(--line); }
   .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 15px; white-space: nowrap; color: var(--ink); letter-spacing: -.01em; }
-  .brand-logo { width: 34px; height: 34px; border-radius: 10px; background: var(--card); border: 1px solid var(--line); display: grid; place-items: center; flex: none; box-shadow: var(--shadow-sm); }
-  .brand-logo img { width: 26px; height: 26px; display: block; }
+  .brand-logo { width: 36px; height: 36px; border-radius: 999px; background: #0a0a0a; border: 1px solid var(--line); display: grid; place-items: center; flex: none; box-shadow: var(--shadow-sm); overflow: hidden; }
+  .brand-logo img { width: 34px; height: 34px; display: block; object-fit: contain; }
   .brand-text { display: flex; flex-direction: column; line-height: 1.2; min-width: 0; }
   .brand-text span:first-child { color: var(--ink); }
   .brand small { font-weight: 500; font-size: 11.5px; color: var(--muted); margin-left: 0; max-width: 240px; overflow: hidden; text-overflow: ellipsis; }
@@ -107,7 +109,7 @@
   .btn.pri:hover { background: var(--brand-deep); border-color: var(--brand-deep); }
   [data-theme="dark"] .btn.pri:hover { background: var(--brand-2); border-color: var(--brand-2); }
   .btn.ok { background: var(--ok); border-color: var(--ok); color: #fff; }
-  [data-theme="dark"] .btn.ok { color: #06140D; }
+  [data-theme="dark"] .btn.ok { color: #041412; }
   .btn.danger { color: var(--bad); }
   .btn.danger:hover { border-color: var(--bad); background: var(--bad-soft); }
   .btn.warn { color: var(--warn); border-color: var(--warn); }
@@ -188,10 +190,10 @@
   .ex-col { display: flex; flex-direction: column; gap: 12px; min-width: 0; }
   .ex-pill { color: #fff; font-weight: 700; font-size: 18px; text-align: center; padding: 12px 8px; border-radius: 14px;
     box-shadow: var(--shadow); border: 0; letter-spacing: -.01em; }
-  .ex-c1 { background: linear-gradient(135deg, #00A055, #006B39); }
-  .ex-c2 { background: linear-gradient(135deg, #C98A4B, #934D25); }
-  .ex-c3 { background: linear-gradient(135deg, #2E8B66, #17503C); }
-  .ex-c4 { background: linear-gradient(135deg, #B07A3A, #6E3A1B); }
+  .ex-c1 { background: linear-gradient(135deg, #C01248, #9A0036); }
+  .ex-c2 { background: linear-gradient(135deg, #2EC4B6, #009082); }
+  .ex-c3 { background: linear-gradient(135deg, #3A72D4, #1750B5); }
+  .ex-c4 { background: linear-gradient(135deg, #C49C57, #725139); }
   .ex-kpi { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow-sm); padding: 10px 12px 8px; text-align: center; }
   .ex-big { font-size: 26px; font-weight: 700; font-variant-numeric: tabular-nums; line-height: 1.2; }
   .ex-lab { font-size: 16px; font-weight: 600; margin-top: 2px; }
@@ -221,7 +223,7 @@
   .pie-small-row b { min-width: 34px; text-align: right; font-variant-numeric: tabular-nums; }
   .ex-section { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin: 6px 0 10px;
     padding: 10px 16px; border-radius: 12px; color: #fff; font-weight: 700; font-size: 15px;
-    background: linear-gradient(90deg, #006B39, #008748 60%, #2E9A62); }
+    background: linear-gradient(90deg, #6E0026, #9A0036 45%, #1750B5 100%); }
   .ex-section .muted { color: rgba(255,255,255,.8); font-weight: 400; }
   .ex-grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-bottom: 16px; }
   @media (max-width: 900px) { .ex-grid2 { grid-template-columns: 1fr; } }
@@ -309,8 +311,8 @@
 .login-tools { position: absolute; top: 14px; right: 16px; }
 .login-card { width: min(420px, 100%); background: var(--card); border: 1px solid var(--line); border-radius: 20px; box-shadow: var(--shadow-lg);
   padding: 36px 32px 24px; text-align: center; animation: ddIn .25s ease-out; }
-.login-logo { width: 64px; height: 64px; margin: 0 auto 10px; border-radius: 18px; display: grid; place-items: center; background: var(--card); border: 1px solid var(--line); box-shadow: var(--shadow); }
-.login-logo img { width: 46px; height: 46px; }
+.login-logo { width: 88px; height: 88px; margin: 0 auto 10px; border-radius: 999px; display: grid; place-items: center; background: #0a0a0a; border: 1px solid var(--line); box-shadow: var(--shadow); overflow: hidden; }
+.login-logo img { width: 84px; height: 84px; object-fit: contain; }
 .login-brand { font-size: 12px; font-weight: 700; letter-spacing: .02em; color: var(--brand); }
 [data-theme="dark"] .login-brand { color: var(--pri); }
 .login-card h1 { margin: 14px 0 4px; font-size: 26px; font-weight: 700; letter-spacing: -.02em; }

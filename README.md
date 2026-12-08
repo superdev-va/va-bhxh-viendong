@@ -1,10 +1,11 @@
-# Quản lý BHXH – Viễn Đông
+# Quản lý BHXH – Việt Mỹ
 
-Ứng dụng quản lý BHXH gồm:
+Ứng dụng quản lý BHXH cho **Công ty Cổ phần Văn hóa Giáo dục Việt Mỹ** (MST `0305072778`), nhân bản từ BHXH Viễn Đông.
 
 - **Front End**: React + Vite (`src/`, `index.html`)
 - **Back End**: Node.js + Express (`server.ts`, `server/`) – nghiệp vụ, đăng nhập Google, xuất Excel/PDF
-- **Cơ sở dữ liệu**: PostgreSQL (dùng chung cho mọi thiết bị, trình duyệt, máy chủ) hoặc file JSON
+- **Cơ sở dữ liệu**: PostgreSQL / MySQL (dùng chung) hoặc file JSON
+- **Thương hiệu**: VA Schools · màu chủ đạo `#9A0036`, `#009082`, `#1750B5`, `#725139`, `#C49C57`
 
 ## Chạy trên máy
 
@@ -41,9 +42,10 @@ Sau đó đổi `DATABASE_URL` của ứng dụng sang chuỗi mới và khởi 
 
 ## Hostinger (Node.js)
 
-- Hostinger hPanel → Websites → Node.js: kết nối repo GitHub, nhánh `main`, Build command `npm run build`,
+- Domain: `vietmy.bhxh.langnghe.me`
+- Hostinger hPanel → Websites → Node.js: Build command `npm run build`,
   Entry file `dist-server/server.js`, Node 22.
-- Biến môi trường (hPanel → Node.js → Environment variables): `NODE_ENV=production`, `GOOGLE_CLIENT_ID`,
+- Biến môi trường: `NODE_ENV=production`, `GOOGLE_CLIENT_ID`,
   `SESSION_SECRET`, `DATABASE_URL`:
   - MySQL của Hostinger: `mysql://<user>:<mật khẩu>@127.0.0.1:3306/<tên database>`
   - Supabase: Connect → Connection string → **Session pooler** (cổng 5432).
@@ -62,5 +64,5 @@ Sau đó đổi `DATABASE_URL` của ứng dụng sang chuỗi mới và khởi 
 Biến môi trường cần đặt trên nền tảng: `DATABASE_URL`, `GOOGLE_CLIENT_ID` (hoặc cấu hình Firebase),
 `SESSION_SECRET`, và tùy chọn `GOOGLE_ALLOWED_DOMAIN`, `ADMIN_EMAIL`, `PORT`. Xem `.env.example`.
 
-Đăng nhập Google: thêm địa chỉ trang (vd. `https://bhxh.viendong.me`) vào **Authorized JavaScript origins**
+Đăng nhập Google: thêm địa chỉ trang (vd. `https://vietmy.bhxh.langnghe.me`) vào **Authorized JavaScript origins**
 của OAuth Client trong Google Cloud Console.

@@ -65,7 +65,7 @@ function rpSortCmp_(ky) {
   };
 }
 // ---------- Biểu đồ SVG đơn giản (không cần thư viện ngoài) ----------
-const CHART_COLORS = ['var(--pri-2)', 'var(--ok)', 'var(--warn)', 'var(--bad)', '#2F6F5E', '#c2410c', '#0f766e', '#a16207', '#0369a1', '#be185d'];
+const CHART_COLORS = ['var(--pri-2)', 'var(--ok)', 'var(--warn)', 'var(--bad)', '#1750B5', '#725139', '#009082', '#C49C57', '#0369a1', '#9A0036'];
 function chartBar(data, opts) {
   opts = opts || {};
   const w = opts.width || 560, h = opts.height || 220, pad = 40, top = 22, bottom = 34;
@@ -137,8 +137,8 @@ function chartGroupedBar(labels, series, opts) {
 }
 // ---------- Biểu đồ cho trang Tổng quan dạng "Executive Summary" ----------
 // Màu đã kiểm tra bằng bộ kiểm tra bảng màu (phân biệt được với người mù màu); số liệu luôn có nhãn đi kèm.
-const EX_NAM = '#008748', EX_NU = '#C98A4B', EX_KHAC = '#8a94a3';
-const EX_PALETTE = ['#008748', '#C98A4B', '#D9A441', '#934D25', '#2F6F5E'];
+const EX_NAM = '#9A0036', EX_NU = '#C49C57', EX_KHAC = '#8a94a3';
+const EX_PALETTE = ['#9A0036', '#009082', '#1750B5', '#725139', '#C49C57'];
 const shortLabel = (s, n) => (s.length > n ? s.slice(0, n - 1) + '…' : s);
 // Gộp các nhóm sau nhóm thứ `max` thành "Khác" để biểu đồ không bị chật
 function foldTop(list, max, keys) {
@@ -263,20 +263,20 @@ function exPerson(color, x, s) {
 function exIcon(kind) {
   if (kind === 'nhansu') {
     let g = '';
-    for (let i = 0; i < 9; i++) g += exPerson(i === 6 ? '#D9A441' : (i % 2 ? EX_NU : EX_NAM), i * 19, 0.9);
+    for (let i = 0; i < 9; i++) g += exPerson(i === 6 ? '#C49C57' : (i % 2 ? EX_NU : EX_NAM), i * 19, 0.9);
     return `<svg viewBox="0 0 172 30" width="172" height="34" aria-hidden="true">${g}</svg>`;
   }
   if (kind === 'tangmoi') {
     return `<svg viewBox="0 0 64 34" width="64" height="38" aria-hidden="true">${exPerson(EX_NAM, 10, 1.05)}
-      <circle cx="46" cy="12" r="10" fill="#D9A441"/><path d="M46 7v10M41 12h10" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg>`;
+      <circle cx="46" cy="12" r="10" fill="#C49C57"/><path d="M46 7v10M41 12h10" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/></svg>`;
   }
   if (kind === 'chiphi') {
     return `<svg viewBox="0 0 70 34" width="70" height="38" aria-hidden="true">
       <rect x="4" y="9" width="40" height="22" rx="4" fill="${EX_NU}"/><circle cx="24" cy="20" r="6" fill="#fff" opacity=".9"/>
-      <circle cx="54" cy="12" r="9" fill="#D9A441"/><circle cx="54" cy="24" r="9" fill="#B8862F"/><text x="54" y="16" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">₫</text></svg>`;
+      <circle cx="54" cy="12" r="9" fill="#C49C57"/><circle cx="54" cy="24" r="9" fill="#725139"/><text x="54" y="16" text-anchor="middle" font-size="10" font-weight="700" fill="#fff">₫</text></svg>`;
   }
   const head = (c, x) => `${exPerson(c, x, 1)}<circle cx="${x + 17}" cy="24" r="5" fill="#fff"/><path d="M${x + 15} 22l4 4M${x + 19} 22l-4 4" stroke="${c}" stroke-width="1.6" stroke-linecap="round"/>`;
-  return `<svg viewBox="0 0 100 34" width="100" height="38" aria-hidden="true">${head('#934D25', 2)}${head(EX_NAM, 36)}${head('#D9A441', 70)}</svg>`;
+  return `<svg viewBox="0 0 100 34" width="100" height="38" aria-hidden="true">${head('#725139', 2)}${head(EX_NAM, 36)}${head('#C49C57', 70)}</svg>`;
 }
 // Ô nhập số tiền: hiển thị có phân tách hàng ngàn, gõ tới đâu định dạng lại tới đó
 function moneyVal(v) { const n = Number(v) || 0; return n ? fmt(n) : ''; }
@@ -595,7 +595,7 @@ function renderDashboard() {
   const seriesQL = [{ label: 'Quỹ lương đóng', color: EX_NAM, values: d.months.map((m) => m.quyLuong) }];
   const seriesTurnover = [
     { label: 'Tăng mới', color: EX_NU, values: d.months.map((m) => m.tangMoi || 0) },
-    { label: 'Nghỉ việc', color: '#D9A441', values: d.months.map((m) => m.nghiViec || 0) }
+    { label: 'Nghỉ việc', color: '#C49C57', values: d.months.map((m) => m.nghiViec || 0) }
   ];
   const thieuKyGoc = d.months.length > 0 && d.months[0].tangMoi === null;
   const t = d.tom;

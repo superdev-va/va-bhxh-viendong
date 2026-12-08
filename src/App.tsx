@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import { Check, LogOut, Maximize2, Minimize2, Moon, RefreshCw, Sun, Type, X } from 'lucide-react';
 import { bootBhxhApp } from './bhxhClient.js';
 import { initialLang, setLang, type Lang } from './i18n';
-import logoMark from './assets/vd-mark.png';
+import logoMark from './assets/va-mark.png';
 import { fetchAuth, LoginScreen, logout, watchSessionExpiry, type AuthConfig, type AuthUser } from './auth';
 
 type Theme = 'light' | 'dark';
@@ -26,12 +26,12 @@ const store = {
 };
 
 const initialTheme = (): Theme => {
-  const v = store.get('vd.theme');
+  const v = store.get('va.theme') || store.get('vd.theme');
   if (v === 'light' || v === 'dark') return v;
   return window.matchMedia?.('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
 };
 const initialFont = (): FontId => {
-  const v = store.get('vd.font');
+  const v = store.get('va.font') || store.get('vd.font');
   return (FONTS.some((f) => f.id === v) ? v : 'be-vietnam-pro') as FontId;
 };
 
@@ -69,7 +69,7 @@ export default function App() {
   useEffect(() => {
     const root = document.documentElement;
     root.dataset.theme = theme;
-    store.set('vd.theme', theme);
+    store.set('va.theme', theme);
     const before = () => { root.dataset.theme = 'light'; };
     const after = () => { root.dataset.theme = theme; };
     window.addEventListener('beforeprint', before);
@@ -84,7 +84,7 @@ export default function App() {
   useEffect(() => {
     const f = FONTS.find((x) => x.id === font)!;
     document.documentElement.style.setProperty('--font', f.stack);
-    store.set('vd.font', font);
+    store.set('va.font', font);
   }, [font]);
 
   // EN / VI
@@ -204,7 +204,7 @@ export default function App() {
       <header className="topbar">
         <div className="brand">
           <span className="brand-logo">
-            <img src={logoMark} alt="Viễn Đông" />
+            <img src={logoMark} alt="VA Schools" />
           </span>
           <span className="brand-text">
             <span>Quản lý BHXH</span>

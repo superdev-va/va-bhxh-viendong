@@ -19,7 +19,7 @@ import {
 } from 'firebase/auth';
 import { AlertCircle, CheckCircle2, ExternalLink, Loader2, LockKeyhole, ShieldCheck } from 'lucide-react';
 import type { Lang } from './i18n';
-import logoMark from './assets/vd-mark.png';
+import logoMark from './assets/va-mark.png';
 
 export interface AuthUser {
   email: string;
@@ -459,9 +459,9 @@ export function LoginScreen({
       <div className="login-tools">{tools}</div>
       <div className="login-card" role="main">
         <div className="login-logo">
-          <img src={logoMark} alt="Viễn Đông" />
+          <img src={logoMark} alt="VA Schools" />
         </div>
-        <div className="login-brand">Viễn Đông</div>
+        <div className="login-brand">Việt Mỹ</div>
         <h1>{t.title}</h1>
         <p className="login-sub">{t.sub}</p>
 
@@ -543,7 +543,7 @@ export function LoginScreen({
         </div>
       </div>
       <p className="login-note">{t.noAccess}</p>
-      <p className="login-company">CÔNG TY CỔ PHẦN ĐẦU TƯ PHÁT TRIỂN THƯƠNG MẠI VIỄN ĐÔNG</p>
+      <p className="login-company">CÔNG TY CỔ PHẦN VĂN HÓA GIÁO DỤC VIỆT MỸ · MST 0305072778</p>
     </div>
   );
 }

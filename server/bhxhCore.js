@@ -3185,10 +3185,10 @@ export function ensureSeeded() {
       khoiTaoCauTruc();
       // Cập nhật thông tin công ty mẫu
       apiSaveInfo({
-        maCty: "CTY01",
-        tenCty: "CÔNG TY CỔ PHẦN ĐẦU TƯ PHÁT TRIỂN THƯƠNG MẠI VIỄN ĐÔNG",
-        mst: "0109998888",
-        diaChi: "Tầng 8, Tòa nhà Sông Hồng, 165 Thái Hà, Đống Đa, Hà Nội",
+        maCty: "VAMY",
+        tenCty: "CÔNG TY CỔ PHẦN VĂN HÓA GIÁO DỤC VIỆT MỸ",
+        mst: "0305072778",
+        diaChi: "",
         vung: "Vùng I",
         luongToiThieu: 4960000,
         luongCoSo: 2340000,

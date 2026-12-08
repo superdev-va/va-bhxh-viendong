@@ -73,7 +73,7 @@ function getFirebaseAdminAuth() {
   return getAdminAuth(app);
 }
 
-/** Tùy chọn: chỉ nhận tài khoản thuộc tên miền Google Workspace này (vd: viendong.me). */
+/** Tùy chọn: chỉ nhận tài khoản thuộc tên miền Google Workspace này (vd: vaschools.edu.vn). */
 const ALLOWED_HD = (process.env.GOOGLE_ALLOWED_DOMAIN || '').trim().toLowerCase();
 const SESSION_HOURS = Math.max(1, Number(process.env.SESSION_HOURS) || 12);
 const COOKIE = 'bhxh_session';
